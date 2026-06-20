@@ -1,0 +1,87 @@
+/* Paleta pastel otoñal */
+:root {
+  --fondo: #fdf6e3;       /* Beige suave */
+  --principal: #d9a066;   /* Marrón pastel */
+  --secundario: #a0522d;  /* Marrón más intenso */
+  --acento: #f4a460;      /* Naranja pastel */
+  --verde: #c3b091;       /* Verde apagado */
+  --texto: #333;
+}
+
+/* General */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: var(--fondo);
+  color: var(--texto);
+  margin: 0;
+  padding: 0;
+}
+
+/* Navbar */
+.navbar {
+  background-color: var(--principal) !important;
+}
+.navbar-brand, .nav-link {
+  color: #fff !important;
+}
+.nav-link:hover {
+  color: var(--acento) !important;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(rgba(217,160,102,0.7), rgba(160,82,45,0.7)), 
+              url('../img/banner.jpg') center/cover no-repeat;
+  color: #fff;
+  height: 100vh;
+  padding: 100px 20px;
+}
+.hero img {
+  border: 5px solid var(--acento);
+}
+.hero h1 {
+  font-size: 3rem;
+  margin-top: 20px;
+}
+
+/* Secciones */
+h2 {
+  color: var(--principal);
+  font-weight: bold;
+}
+
+/* Proyectos */
+.proyecto-card {
+  border: none;
+  transition: transform 0.3s ease;
+}
+.proyecto-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+.card-title {
+  color: var(--secundario);
+}
+
+/* Contacto */
+#contacto a {
+  color: var(--principal);
+  text-decoration: none;
+}
+#contacto a:hover {
+  color: var(--acento);
+  text-decoration: underline;
+}
+form .btn-primary {
+  background-color: var(--acento);
+  border: none;
+}
+form .btn-primary:hover {
+  background-color: var(--secundario);
+}
+
+/* Footer */
+footer {
+  background-color: var(--secundario);
+  color: #fff;
+}
